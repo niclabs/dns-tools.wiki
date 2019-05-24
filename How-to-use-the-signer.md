@@ -1,4 +1,8 @@
-This program signs a DNSSEC Zone using a PKCS11-compatible library. For compiling it, you need to have installed Go 1.12 or higher on your machine. This guide assumes that you have [configured correctly your Go environment](https://github.com/golang/go/wiki/SettingGOPATH)
+This program signs a DNSSEC Zone using a PKCS11-compatible library. 
+
+Its compilation requires you to have installed Go 1.12 or higher on your machine. 
+
+This guide assumes that you have [configured correctly your Go environment](https://github.com/golang/go/wiki/SettingGOPATH)
 
 # Compilation
 
