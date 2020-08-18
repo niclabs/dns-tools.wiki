@@ -89,7 +89,7 @@ The line `set -e` allows the script to finish if any line throws an error code. 
 
 If the zone is successfully signed, the `named` service is restarted, reloading the new signed zone.
 
-You could set this script to execute in your crontab each hour or each few minutes, depending your needs:
+You could set this script to execute in your crontab each hour or each few minutes, depending on your needs:
 
 ```
 0       *       *       *       *       /usr/local/bin/update_zone.sh (Every hour)
